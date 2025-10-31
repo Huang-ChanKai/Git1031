@@ -17,3 +17,12 @@
 - git push -u origin main
 - check status of the new github repository
 - 
+
+# git branch
+- git checkout -b branch_name
+- git switch branch_name //
+- git status #check current branch //
+- git add .
+- git commit -m 'msg'
+- git push --set-upstream orgin branch_name
+
