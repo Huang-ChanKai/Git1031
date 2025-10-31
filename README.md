@@ -24,5 +24,5 @@
 - git status #check current branch //
 - git add .
 - git commit -m 'msg'
-- git push --set-upstream orgin branch_name
+- git push --set-upstream origin branch_name //
 
